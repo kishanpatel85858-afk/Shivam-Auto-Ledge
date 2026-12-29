@@ -7,6 +7,7 @@ import {
   Users,
 } from 'lucide-react';
 import type { AppView, SecuritySettings } from '../types';
+import anuragEmblem from '../assets/images/anurag_app_emblem_1798375260543.jpg';
 
 interface SidebarNavProps {
   activeView: AppView;
@@ -44,7 +45,7 @@ export const SidebarNav: React.FC<SidebarNavProps> = ({
       <aside className="no-print fixed inset-y-0 left-0 z-30 hidden w-64 flex-col bg-[#0B1B34] text-white lg:flex">
         <div className="flex items-center gap-3 border-b border-white/10 px-6 py-5">
           <img
-            src="/src/assets/images/anurag_app_emblem_1798375260543.jpg"
+            src={anuragEmblem}
             alt="ANURAG logo"
             referrerPolicy="no-referrer"
             className="h-10 w-10 shrink-0 rounded-lg object-cover ring-1 ring-white/15"

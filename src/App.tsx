@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { Lock, Plus } from 'lucide-react';
+import anuragEmblem from './assets/images/anurag_app_emblem_1798375260543.jpg';
 import type {
   AppView,
   Customer,
@@ -450,7 +451,7 @@ export default function App() {
         <header className="no-print sticky top-0 z-20 flex h-14 items-center justify-between gap-4 border-b border-slate-200 bg-white/95 px-4 backdrop-blur-md sm:px-6 lg:h-16 lg:px-8">
           <div className="flex min-w-0 items-center gap-3">
             <img
-              src="/src/assets/images/anurag_app_emblem_1798375260543.jpg"
+              src={anuragEmblem}
               alt="ANURAG logo"
               referrerPolicy="no-referrer"
               className="h-8 w-8 shrink-0 rounded-lg object-cover lg:hidden"

@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Lock, ShieldCheck, X } from 'lucide-react';
 import type { SecuritySettings, StaffMember } from '../../types';
+import anuragEmblem from '../../assets/images/anurag_app_emblem_1798375260543.jpg';
 
 interface PinAuthModalProps {
   open: boolean;
@@ -100,7 +101,7 @@ export const PinAuthModal: React.FC<PinAuthModalProps> = ({
           <div className="flex items-center gap-3">
             {mode === 'lock-screen' ? (
               <img
-                src="/src/assets/images/anurag_app_emblem_1798375260543.jpg"
+                src={anuragEmblem}
                 alt="ANURAG emblem"
                 referrerPolicy="no-referrer"
                 className="h-11 w-11 rounded-xl object-cover"

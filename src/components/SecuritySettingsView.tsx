@@ -12,6 +12,7 @@ import {
 import type { LedgerData, SecuritySettings, StaffMember } from '../types';
 import { validateIndianMobile } from '../utils/ledger';
 import { exportJsonBackupFile, isValidLedgerBackup } from '../utils/storage';
+import workshopBanner from '../assets/images/shivam_auto_workshop_1798375263522.jpg';
 
 interface SecuritySettingsViewProps {
   data: LedgerData;
@@ -129,7 +130,7 @@ export const SecuritySettingsView: React.FC<SecuritySettingsViewProps> = ({
       {/* Business Showcase Header */}
       <div className="relative overflow-hidden rounded-xl border border-slate-200 bg-[#0B1B34]">
         <img
-          src="/src/assets/images/shivam_auto_workshop_1798375263522.jpg"
+          src={workshopBanner}
           alt="Shivam Automobiles workshop storefront"
           referrerPolicy="no-referrer"
           className="h-44 w-full object-cover opacity-55 sm:h-52"

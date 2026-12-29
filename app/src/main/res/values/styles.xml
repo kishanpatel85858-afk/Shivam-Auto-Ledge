@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Anurag" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#0B1B34</item>
+        <item name="android:colorPrimaryDark">#0B1B34</item>
+        <item name="android:colorAccent">#15803D</item>
+        <item name="android:statusBarColor">#0B1B34</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowBackground">#F4F6F9</item>
+    </style>
+</resources>
