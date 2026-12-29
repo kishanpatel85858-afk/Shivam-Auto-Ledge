@@ -1,0 +1,6 @@
+{
+  "name": "ANURAG — Shivam Automobiles",
+  "description": "Offline-first customer management and udhaar credit ledger for Shivam Automobiles with WhatsApp reminders, payment receipts, reports, and role-based access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
