@@ -27,12 +27,13 @@ jobs:
           if [ -f package-lock.json ]; then
             npm ci --no-audit --no-fund
           else
-            npm install --no-audit --no-fund
+            npm install --legacy-peer-deps --no-audit --no-fund
           fi
           npm run build
           rm -rf app/src/main/assets/www
           mkdir -p app/src/main/assets/www
           cp -r dist/. app/src/main/assets/www/
+          rm -rf app/src/main/assets/www/src
           test -f app/src/main/assets/www/index.html
           ls -lh app/src/main/assets/www/
 
